@@ -20,7 +20,7 @@ slugify('Hello World!');  // "hello-world"
 
 ## Testing
 
-Run the tests wih:
+Run the tests with:
 
 ```bash
 node strings.test.js
